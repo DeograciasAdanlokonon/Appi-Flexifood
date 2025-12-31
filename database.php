@@ -3,10 +3,10 @@
 class Database
 {
     // LIVE DATABASE 
-    private static $dbHost = "db5018942665.hosting-data.io";
-    private static $dbName = "dbs14928922";
-    private static $dbUser = "dbu194300";
-    private static $dbPassword ="f28b91c8-f94f-48b3-9a9a-3ba7812e3b86";
+    private static $dbHost = "db_host";
+    private static $dbName = "db_name";
+    private static $dbUser = "db_user";
+    private static $dbPassword ="db_password";
 
     private static $connection = null;
 
